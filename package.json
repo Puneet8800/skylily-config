@@ -1,0 +1,10 @@
+{
+  "name": "skylily-config",
+  "version": "1.0.0",
+  "description": "Configuration management CLI",
+  "type": "module",
+  "bin": { "sky-config": "dist/index.js" },
+  "scripts": { "build": "tsc" },
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.3.0", "@types/node": "^20.0.0" }
+}
